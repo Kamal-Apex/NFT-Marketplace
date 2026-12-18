@@ -38,4 +38,4 @@ git clone https://github.com/Kamal-Apex/Information-Game.git
 Kamal Apex
 Frontend Developer | Founder of TEAM APEX
 🔗 GitHub: Kamal-Apex
-🌐 Portfolio: https:/kamalapex2024.vercel.app
+🌐 Portfolio: https://kamalapex2024.vercel.app
