@@ -1,5 +1,5 @@
 
-# 🎮 Information Game
+# 🎮 NFT-Marketplace
 
 ### A Modern Multi-Page Digital Marketplace Template
 
