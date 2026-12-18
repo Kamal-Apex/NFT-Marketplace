@@ -1,19 +1,20 @@
-# ⏰ Digital Clock
 
-### A Simple & Clean Digital Clock Web App
+# 🎮 Information Game
 
-A multi-feature digital clock built with **HTML**, **CSS**, and **JavaScript**.  
-Includes clock, alarm, timer, and stopwatch.
+### A Modern Multi-Page Digital Marketplace Template
+
+A clean and responsive multi-page website template designed for showcasing digital items, collections, and creator profiles. Built with pure **HTML** and **CSS**.
 
 ---
 
 ## 🚀 Features
 
-- 🕒 Real-time Digital Clock  
-- 🔔 Alarm functionality  
-- ⏱️ Timer  
-- ⏲️ Stopwatch  
-- 📱 Responsive design for mobile  
+- 🏠 Modern Homepage  
+- 🔍 Explore page  
+- 📄 Item details page  
+- 👤 Author profile page  
+- 🧑‍💼 User profile page  
+- 📱 Fully responsive design  
 
 ---
 
@@ -21,7 +22,7 @@ Includes clock, alarm, timer, and stopwatch.
 
 - **HTML5**
 - **CSS3**
-- **JavaScript**
+- **Font Awesome**
 
 ---
 
@@ -30,12 +31,11 @@ Includes clock, alarm, timer, and stopwatch.
 1. Clone the repository  
 2. Open `index.html` in your browser
 
-
-git clone https://github.com/Kamal-Apex/Digital-Clock.git
+git clone https://github.com/Kamal-Apex/Information-Game.git
 
 
 👨‍💻 Developer
 Kamal Apex
 Frontend Developer | Founder of TEAM APEX
 🔗 GitHub: Kamal-Apex
-🌐 Portfolio: kamalapex2024.vercel.app
+🌐 Portfolio: https:/kamalapex2024.vercel.app
