@@ -30,8 +30,9 @@ Includes clock, alarm, timer, and stopwatch.
 1. Clone the repository  
 2. Open `index.html` in your browser
 
-```bash
+
 git clone https://github.com/Kamal-Apex/Digital-Clock.git
+
 
 👨‍💻 Developer
 Kamal Apex
